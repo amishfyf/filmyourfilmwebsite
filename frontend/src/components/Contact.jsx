@@ -128,7 +128,7 @@ export default function Contact() {
       <div className="contact-right animate-up">
         <div className="bento-grid">
           <a
-            href="mailto:ea@filmyourfilm.com"
+            href="mailto:gaurav@filmyourfilm.com"
             className="bento-card card-email"
           >
             <div className="card-logo">
@@ -136,7 +136,7 @@ export default function Contact() {
             </div>
             <div className="card-content">
               <h3>Email</h3>
-              <p>ea@filmyourfilm.com</p>
+              <p>gaurav@filmyourfilm.com</p>
             </div>
           </a>
 
@@ -185,13 +185,13 @@ export default function Contact() {
             </div>
           </a>
 
-          <a href="tel:9888899224" className="bento-card card-phone">
+          <a href="tel:+919888899224" className="bento-card card-phone">
             <div className="card-logo">
               <img src="/phone.svg" alt="Phone" />
             </div>
             <div className="card-content">
               <h3>Phone</h3>
-              <p>+91 9888899224</p>
+              <p>+91 98888 99224</p>
             </div>
           </a>
         </div>
